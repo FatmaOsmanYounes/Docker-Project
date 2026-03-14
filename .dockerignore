@@ -1,0 +1,8 @@
+.env
+ssl/
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
